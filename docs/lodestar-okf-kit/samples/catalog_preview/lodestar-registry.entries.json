@@ -1,0 +1,310 @@
+{
+  "anchors/capability/seat-eligibility": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/capability/seat-eligibility",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/capability",
+    "entrySource": {
+      "displayName": "Seat eligibility",
+      "description": "Deciding which passengers may occupy which seats."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/capability/seat-eligibility",
+          "concept_type": "Capability",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:capability:seat-eligibility",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "capability"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Capability** · seat-operations\n> **Source:** `registry:capability:seat-eligibility` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Seat eligibility\n\nDeciding which passengers may occupy which seats.\n\n**Also known as:** `seat eligibility`, `seat restrictions`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/component/seating.checkin": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component/seating.checkin",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component",
+    "entrySource": {
+      "displayName": "Check-in",
+      "description": "Passenger check-in flow, including document and eligibility checks."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/component/seating.checkin",
+          "concept_type": "Component",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:component:seating.checkin",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "component"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Component** · seat-operations\n> **Source:** `registry:component:seating.checkin` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Check-in\n\nPassenger check-in flow, including document and eligibility checks.\n\n**Also known as:** `check-in`, `checkin`, `CKI`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/component/seating.seat-assignment": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component/seating.seat-assignment",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component",
+    "entrySource": {
+      "displayName": "Seat Assignment",
+      "description": "Allocates and changes seats, applying seat eligibility rules."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/component/seating.seat-assignment",
+          "concept_type": "Component",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:component:seating.seat-assignment",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "component"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Component** · seat-operations\n> **Source:** `registry:component:seating.seat-assignment` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Seat Assignment\n\nAllocates and changes seats, applying seat eligibility rules.\n\n**Also known as:** `seat assignment`, `seatalloc`, `seat-alloc`, `seat-service`, `SA`, `Seating`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/domain/seat-operations": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/domain/seat-operations",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/domain",
+    "entrySource": {
+      "displayName": "Seat Operations",
+      "description": "Check-in, seating, boarding and flight close for departing flights."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/domain/seat-operations",
+          "concept_type": "Domain",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:domain:seat-operations",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "domain"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Domain** · seat-operations\n> **Source:** `registry:domain:seat-operations` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Seat Operations\n\nCheck-in, seating, boarding and flight close for departing flights.\n\n**Also known as:** `seat operations`, `DC`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/system/seating": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/system/seating",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/system",
+    "entrySource": {
+      "displayName": "Seating System",
+      "description": "The system that runs check-in, seat assignment and boarding."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/system/seating",
+          "concept_type": "System",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:system:seating",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "system"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **System** · seat-operations\n> **Source:** `registry:system:seating` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Seating System\n\nThe system that runs check-in, seat assignment and boarding.\n\n**Also known as:** `seat-core`, `SEATOPS`, `SEAT`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/term/exit-row": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term/exit-row",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term",
+    "entrySource": {
+      "displayName": "Exit row",
+      "description": "A seat row adjacent to an emergency exit, with occupant restrictions."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/term/exit-row",
+          "concept_type": "Term",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:term:exit-row",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "term"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Term** · seat-operations\n> **Source:** `registry:term:exit-row` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Exit row\n\nA seat row adjacent to an emergency exit, with occupant restrictions.\n\n**Also known as:** `exit row`, `emergency exit row`, `EXIT`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/term/infant": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term/infant",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term",
+    "entrySource": {
+      "displayName": "Infant",
+      "description": "A passenger under 2 years travelling on an adult's lap (INF)."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/term/infant",
+          "concept_type": "Term",
+          "lifecycle": "stable",
+          "domain": "seat-operations",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:term:infant",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "term"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Term** · seat-operations\n> **Source:** `registry:term:infant` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Infant\n\nA passenger under 2 years travelling on an adult's lap (INF).\n\n**Also known as:** `INF`, `lap infant`, `infant`\n\n## OKF Metadata\n\n```yaml\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "Lodestar anchor registry",
+      "description": "Canonical domains, systems, components, capabilities and terms every Lodestar bundle anchors to. Use it to resolve names and aliases."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# Lodestar anchor registry\n\n## Capability\n\n* [Seat eligibility](/anchors/capability/seat-eligibility.md) - Deciding which passengers may occupy which seats.\n\n## Component\n\n* [Check-in](/anchors/component/seating.checkin.md) - Passenger check-in flow, including document and eligibility checks.\n* [Seat Assignment](/anchors/component/seating.seat-assignment.md) - Allocates and changes seats, applying seat eligibility rules.\n\n## Domain\n\n* [Seat Operations](/anchors/domain/seat-operations.md) - Check-in, seating, boarding and flight close for departing flights.\n\n## System\n\n* [Seating System](/anchors/system/seating.md) - The system that runs check-in, seat assignment and boarding.\n\n## Term\n\n* [Exit row](/anchors/term/exit-row.md) - A seat row adjacent to an emergency exit, with occupant restrictions.\n* [Infant](/anchors/term/infant.md) - A passenger under 2 years travelling on an adult's lap (INF).\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

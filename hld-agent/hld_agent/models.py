@@ -39,7 +39,7 @@ class RequirementBrief(BaseModel):
 # ---------- retrieval ----------
 class Evidence(BaseModel):
     id: str = ""                 # EV-n, assigned by EvidencePool
-    source: str                  # provider name: "stratum", "local-kb", ...
+    source: str                  # provider name: "lodestar", "local-kb", ...
     kind: str = "doc"            # code | interface | datastore | adr | standard | hld | doc
     title: str
     uri: str

@@ -1,17 +1,17 @@
-"""Retrieval over an MCP server (e.g. Stratum / EKG) exposing a search tool.
+"""Retrieval over an MCP server (e.g. Lodestar) exposing a search tool.
 
 Talks to the server with the official `mcp` SDK (stdio or streamable HTTP). The tool name,
 argument names and result shape are configuration, so no code change is needed to point
-it at Stratum's real contract.
+it at Lodestar's real contract.
 
 Example config (config.yaml -> retrieval.providers[]):
   - type: mcp
-    name: stratum
+    name: lodestar
     transport: streamable_http          # or stdio
     url: http://localhost:8000/mcp
-    headers: {Authorization: "Bearer ${STRATUM_TOKEN}"}
+    headers: {Authorization: "Bearer ${LODESTAR_TOKEN}"}
     tool: search
-    args: {query: "{query}", k: "{k}", domain: dcs}
+    args: {query: "{query}", k: "{k}", domain: seating}
     result:
       items: results                    # key holding the hit list ("" = top-level list)
       title: title

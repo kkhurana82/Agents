@@ -290,4 +290,4 @@ Cited 6 of 15 retrieved items. Revision is the source commit/version at retrieva
 * [[EV-6,EV-6]]*EV-6* Seat Assignment Service - HLD (approved) › Deployment (hld, local-kb) - `kb/hld/seat-assignment-service-hld.adoc#deployment`
 * [[EV-7,EV-7]]*EV-7* API Security Standard › Personal data (standard, local-kb) - `kb/standards/security-standard.adoc#personal-data`
 * [[EV-8,EV-8]]*EV-8* Platform Resilience Standard › Idempotency (standard, local-kb) - `kb/standards/resilience-standard.adoc#idempotency`
-* [[EV-12,EV-12]]*EV-12* SeatAssignmentService.assignSeat (code, stratum) - `repo://dcs-seat/src/main/java/com/dcs/seat/SeatAssignmentService.java#L40` @ `9f3c2ab`
+* [[EV-12,EV-12]]*EV-12* SeatAssignmentService.assignSeat (code, lodestar) - `repo://seat-core/src/main/java/com/acme/seat/SeatAssignmentService.java#L40` @ `9f3c2ab`

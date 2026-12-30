@@ -17,17 +17,17 @@ retrieval:
       name: local-kb
       paths: [examples/kb]
 
-    - type: mcp                                    # Stratum / EKG knowledge graph
-      name: stratum
+    - type: mcp                                    # Lodestar knowledge graph
+      name: lodestar
       transport: stdio                             # streamable_http for the deployed server
       command: python
-      command_args: [examples/stratum_stub_server.py]
+      command_args: [examples/lodestar_stub_server.py]
       # transport: streamable_http
-      # url: https://stratum.internal/mcp
-      # headers: {Authorization: "Bearer ${STRATUM_TOKEN}"}
+      # url: https://lodestar.internal/mcp
+      # headers: {Authorization: "Bearer ${LODESTAR_TOKEN}"}
       tool: search
-      args: {query: "{query}", k: "{k}", domain: dcs}
-      result:                                      # map Stratum's hit shape onto evidence fields
+      args: {query: "{query}", k: "{k}", domain: seating}
+      result:                                      # map Lodestar's hit shape onto evidence fields
         items: results
         title: title
         uri: uri

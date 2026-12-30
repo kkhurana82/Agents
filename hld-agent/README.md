@@ -1,6 +1,6 @@
 # hld-agent
 
-A LangGraph agent that writes a **High-Level Design in AsciiDoc**. It takes a requirement or story and drafts each section of your team's `.adoc` HLD template. It grounds the draft in your knowledge base: Stratum/EKG over MCP, plus local standards, ADRs and past HLDs. An architect stays in control at two checkpoints.
+A LangGraph agent that writes a **High-Level Design in AsciiDoc**. It takes a requirement or story and drafts each section of your team's `.adoc` HLD template. It grounds the draft in your knowledge base: Lodestar over MCP, plus local standards, ADRs and past HLDs. An architect stays in control at two checkpoints.
 
 ```
 intake -> retrieve -> gap questions --(architect answers)--> propose decisions --(architect accepts/amends/rejects)-->
@@ -69,9 +69,9 @@ python -c "from hld_agent.template import parse_template as p; [print(s.id, s.mo
 
 Diagrams: `agent.diagram_syntax: mermaid | plantuml`. To render them you need asciidoctor-diagram or Kroki in your pipeline.
 
-## Connecting Stratum (MCP)
+## Connecting Lodestar (MCP)
 
-Configure `retrieval.providers[].type: mcp` with `transport: streamable_http` (or `stdio`), the tool name, the argument template and a `result:` mapping onto evidence fields (dot paths allowed). See `config.example.yaml`. `examples/stratum_stub_server.py` is a stand-in with the same contract. If a provider fails, the run continues, and the failure appears in `retrieval_warnings` in the review report.
+Configure `retrieval.providers[].type: mcp` with `transport: streamable_http` (or `stdio`), the tool name, the argument template and a `result:` mapping onto evidence fields (dot paths allowed). See `config.example.yaml`. `examples/lodestar_stub_server.py` is a stand-in with the same contract. If a provider fails, the run continues, and the failure appears in `retrieval_warnings` in the review report.
 
 ## Tests
 

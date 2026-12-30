@@ -30,22 +30,22 @@ def test_pool_dedupes_and_keeps_stable_ids():
 
 
 def test_mcp_provider_stdio_roundtrip(root):
-    """Real MCP session over stdio against the stub Stratum server."""
+    """Real MCP session over stdio against the stub Lodestar server."""
     prov = MCPSearchProvider(
-        "stratum", "stdio", command=sys.executable, cmd_args=[str(root / "examples/stratum_stub_server.py")],
-        tool="search", args={"query": "{query}", "k": "{k}", "domain": "dcs"},
+        "lodestar", "stdio", command=sys.executable, cmd_args=[str(root / "examples/lodestar_stub_server.py")],
+        tool="search", args={"query": "{query}", "k": "{k}", "domain": "seating"},
         result={"items": "results", "snippet": "text", "kind": "artifact_type", "revision": "provenance.commit"},
         timeout_s=60)
     res = prov.search_many(["seat assignment idempotency", "party members PNR"], 2)
     assert len(res) == 2
     top = res[0][0]
-    assert top.source == "stratum" and top.kind in ("code", "interface") and top.revision == "9f3c2ab"
+    assert top.source == "lodestar" and top.kind in ("code", "interface") and top.revision == "9f3c2ab"
     assert any("PnrQueryClient" in e.uri for e in res[1])
 
 
 def test_mcp_provider_reports_missing_tool(root):
-    prov = MCPSearchProvider("stratum", "stdio", command=sys.executable,
-                             cmd_args=[str(root / "examples/stratum_stub_server.py")], tool="nope", timeout_s=60)
+    prov = MCPSearchProvider("lodestar", "stdio", command=sys.executable,
+                             cmd_args=[str(root / "examples/lodestar_stub_server.py")], tool="nope", timeout_s=60)
     try:
         prov.search_many(["x"], 1)
         raise AssertionError("expected failure")
