@@ -1,0 +1,50 @@
+[
+  {
+    "code": "DER003",
+    "severity": "error",
+    "file": "changes/PROMO-412.md",
+    "msg": "trust_tier 'human_reviewed' but current `verified` events (at >= generated.at, OKF v0.3 \u00a75.3) give 'unverified'"
+  },
+  {
+    "code": "ANC001",
+    "severity": "error",
+    "file": "changes/PROMO-412.md",
+    "msg": "anchor 'Promotions' is an alias; use canonical 'component:storefront.promotions'"
+  },
+  {
+    "code": "ANC003",
+    "severity": "error",
+    "file": "changes/PROMO-412.md",
+    "msg": "primary_component 'Promotions' must be a component: anchor"
+  },
+  {
+    "code": "HDR001",
+    "severity": "error",
+    "file": "changes/PROMO-412.md",
+    "msg": "reader header out of sync with frontmatter (run header --fix)"
+  },
+  {
+    "code": "ID001",
+    "severity": "error",
+    "file": "changes/mobile-app-promo-recheck.md",
+    "msg": "entry ID 'changes/mobile-app-promo-recheck' does not match ^changes/(?P<key>[A-Z][A-Z0-9]+-\\d+)$ (IDs derive from source identity, never from titles)"
+  },
+  {
+    "code": "TRU003",
+    "severity": "error",
+    "file": "decisions/PROMO-412/c88123.md",
+    "msg": "unverified llm-extracted concept must be status: draft until verified"
+  },
+  {
+    "code": "LIF001",
+    "severity": "error",
+    "file": "changes/PROMO-401.md",
+    "msg": "concept vanished since build jira-promo-20261124T180000Z: kcmd push would DELETE its entry. Keep the file with status: deprecated, valid_to, and superseded_by if it moved or was replaced."
+  },
+  {
+    "code": "LIF004",
+    "severity": "warn",
+    "file": "changes/PROMO-412.md",
+    "msg": "content changed but source_revision did not: non-deterministic emitter?"
+  }
+]

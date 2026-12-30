@@ -1,0 +1,33 @@
+{
+  "entry_group": "brd-promo",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "brd@1",
+  "build_id": "brd-promo-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "requirements/BRD-PROMO/BR-PROMO-014": {
+      "concept_id": "brd-promo:requirements/BRD-PROMO/BR-PROMO-014",
+      "type": "Requirement",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "brd:BRD-PROMO#BR-PROMO-014",
+      "source_revision": "v12",
+      "hash": "7c2a6065f37dc545"
+    },
+    "rules/BRD-PROMO/BR-PROMO-014/eligibility-631276": {
+      "concept_id": "brd-promo:rules/BRD-PROMO/BR-PROMO-014/eligibility-631276",
+      "type": "BusinessRule",
+      "lifecycle": "draft",
+      "trust_tier": "unverified",
+      "source_ref": "brd:BRD-PROMO#BR-PROMO-014/eligibility-631276",
+      "source_revision": "v12",
+      "hash": "f18787ae36801ccd"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": 1.0,
+    "questions": 1
+  }
+}

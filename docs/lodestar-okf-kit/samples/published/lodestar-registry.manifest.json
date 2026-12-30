@@ -1,0 +1,78 @@
+{
+  "entry_group": "lodestar-registry",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "registry@1",
+  "build_id": "lodestar-registry-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "anchors/capability/promo-eligibility": {
+      "concept_id": "lodestar-registry:anchors/capability/promo-eligibility",
+      "type": "Capability",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:capability:promo-eligibility",
+      "source_revision": "reg-v1.0",
+      "hash": "608b618d66af8dc5"
+    },
+    "anchors/component/storefront.checkout": {
+      "concept_id": "lodestar-registry:anchors/component/storefront.checkout",
+      "type": "Component",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:component:storefront.checkout",
+      "source_revision": "reg-v1.0",
+      "hash": "2ec8a73ebd2987b2"
+    },
+    "anchors/component/storefront.promotions": {
+      "concept_id": "lodestar-registry:anchors/component/storefront.promotions",
+      "type": "Component",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:component:storefront.promotions",
+      "source_revision": "reg-v1.0",
+      "hash": "44d191751a94ac46"
+    },
+    "anchors/domain/order-management": {
+      "concept_id": "lodestar-registry:anchors/domain/order-management",
+      "type": "Domain",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:domain:order-management",
+      "source_revision": "reg-v1.0",
+      "hash": "80b5c22b9a80cdea"
+    },
+    "anchors/system/storefront": {
+      "concept_id": "lodestar-registry:anchors/system/storefront",
+      "type": "System",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:system:storefront",
+      "source_revision": "reg-v1.0",
+      "hash": "1b6374b260bdd332"
+    },
+    "anchors/term/clearance-item": {
+      "concept_id": "lodestar-registry:anchors/term/clearance-item",
+      "type": "Term",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:term:clearance-item",
+      "source_revision": "reg-v1.0",
+      "hash": "3aab274f44929412"
+    },
+    "anchors/term/promo-code": {
+      "concept_id": "lodestar-registry:anchors/term/promo-code",
+      "type": "Term",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "registry:term:promo-code",
+      "source_revision": "reg-v1.0",
+      "hash": "e345a5a48a6cbfd5"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": null,
+    "questions": 0
+  }
+}

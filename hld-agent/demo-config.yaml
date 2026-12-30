@@ -26,7 +26,7 @@ retrieval:
       # url: https://stratum.internal/mcp
       # headers: {Authorization: "Bearer ${STRATUM_TOKEN}"}
       tool: search
-      args: {query: "{query}", k: "{k}", domain: dcs}
+      args: {query: "{query}", k: "{k}", domain: seating}
       result:                                      # map Stratum's hit shape onto evidence fields
         items: results
         title: title

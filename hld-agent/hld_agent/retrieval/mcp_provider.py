@@ -11,7 +11,7 @@ Example config (config.yaml -> retrieval.providers[]):
     url: http://localhost:8000/mcp
     headers: {Authorization: "Bearer ${STRATUM_TOKEN}"}
     tool: search
-    args: {query: "{query}", k: "{k}", domain: dcs}
+    args: {query: "{query}", k: "{k}", domain: seating}
     result:
       items: results                    # key holding the hit list ("" = top-level list)
       title: title

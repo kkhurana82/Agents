@@ -117,7 +117,7 @@ Effort assumes part-time work alongside the day job. **[Guessing]**
 
 | Phase | Scope | Exit criteria |
 |---|---|---|
-| **0. Gold sets** (week 1) | 10–15 cases per agent: synthetic copies in the repo, real ones inside Sabre only. Run GPT Researcher on local docs as a baseline. | Each agent has a scored baseline. |
+| **0. Gold sets** (week 1) | 10–15 cases per agent: synthetic copies in the repo, real ones kept private. Run GPT Researcher on local docs as a baseline. | Each agent has a scored baseline. |
 | **1. HLD v0.2 + common** (weeks 1–2) | Prompts moved to files, template version recorded in output, `common/` extracted, `requirements.yaml` intake | hld-agent tests green on `common/`; HLD run on 3 approved past features |
 | **2. docs-mcp** (weeks 2–3) | Document reader, passage index, MCP server, `verify_quote` | Right passage in the top 5 results for ≥80% of gold questions |
 | **3. BRD agent v0.1** (weeks 3–5) | Full flow with quality rules and traceability | End-to-end demo: notes → approved BRD → HLD draft, IDs traced throughout |
@@ -150,8 +150,8 @@ Every run writes a review report (status, coverage, open findings). Track these 
 
 ### 2.11 Governance and data handling
 
-- The public repo contains **generic code and synthetic examples only**: no Sabre code, documents, templates or data.
-- Running against real Sabre material happens **only inside an approved Sabre environment**, with an approved model provider (for example Vertex AI in a Sabre GCP project). **[Guessing]** Confirm the approved setup with security before the first real run.
+- The public repo contains **generic code and synthetic examples only**: no proprietary code, documents, templates or data.
+- Running against real company material happens **only inside an approved company environment**, with an approved model provider (for example Vertex AI in a company GCP project). **[Guessing]** Confirm the approved setup with security before the first real run.
 - Every output is labelled as an AI-assisted draft. Decisions are recorded with their approver. Checkpoint databases act as the audit trail.
 
 ---
@@ -208,7 +208,7 @@ flowchart LR
 
 ### 3.5 Open questions
 
-- Which diagram syntax does the Sabre AsciiDoc pipeline render: Mermaid or PlantUML?
+- Which diagram syntax does the team's AsciiDoc pipeline render: Mermaid or PlantUML?
 - What is Stratum's real search tool contract (name, arguments, result shape)?
 - How many approved HLDs are available for learning (≥10 needed for reliable statistics **[Guessing]**)?
 
@@ -269,7 +269,7 @@ LLM seam, evidence pool, citation check, checkpoint CLI and critic loop from `co
 ### 4.5 Open questions
 
 - Which document sets come first, and who writes the question set?
-- Does the report need AsciiDoc to match other Sabre docs, or is Markdown fine?
+- Does the report need AsciiDoc to match the team's other docs, or is Markdown fine?
 
 ---
 
@@ -358,7 +358,7 @@ requirements:
 
 ### 5.7 Open questions
 
-- Is there a Sabre BRD template, or should it be learned from approved BRDs?
+- Is there a company BRD template, or should it be learned from approved BRDs?
 - Who approves a BRD: product owner, business analyst, or both?
 - Are meeting transcripts available in text form, and may they be processed in the approved environment?
 
@@ -373,7 +373,7 @@ Agents/
 ├── hld-agent/         # v0.1 in repo
 ├── research-agent/
 ├── brd-agent/
-├── evals/             # synthetic gold sets (real ones stay inside Sabre)
+├── evals/             # synthetic gold sets (real ones stay private)
 └── docs/
     └── strategy.md    # this document
 ```
@@ -382,12 +382,12 @@ Agents/
 
 ## 7. Next actions
 
-1. Write the gold sets: 10–15 cases each for HLD, Research and BRD (synthetic in repo, real inside Sabre).
+1. Write the gold sets: 10–15 cases each for HLD, Research and BRD (synthetic in the repo, real ones kept private).
 2. Run GPT Researcher on local documents as the research baseline and score it.
 3. HLD v0.2: prompts to files, template version in output, `common/` extracted, `requirements.yaml` intake.
 4. Build `docs-mcp` and measure passage recall before writing agent logic.
 5. BRD agent v0.1, then the end-to-end demo: notes → BRD → HLD with IDs traced throughout.
-6. Confirm the approved environment and model provider for running on real Sabre material.
+6. Confirm the approved environment and model provider for running on real company material.
 
 ---
 

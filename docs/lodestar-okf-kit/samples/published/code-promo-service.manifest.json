@@ -1,0 +1,60 @@
+{
+  "entry_group": "code-promo-service",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "code-repo@2",
+  "build_id": "code-promo-service-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied": {
+      "concept_id": "code-promo-service:infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied",
+      "type": "InfraResource",
+      "lifecycle": "stable",
+      "trust_tier": "unverified",
+      "source_ref": "git:promo-service:terraform/pubsub.tf#google_pubsub_topic.promo_applied",
+      "source_revision": "4be09a1c77d2",
+      "hash": "2c8a0b24e9107506"
+    },
+    "interfaces/api/promo-api.yaml/applyPromo": {
+      "concept_id": "code-promo-service:interfaces/api/promo-api.yaml/applyPromo",
+      "type": "Interface",
+      "lifecycle": "stable",
+      "trust_tier": "unverified",
+      "source_ref": "git:promo-service:api/promo-api.yaml#applyPromo",
+      "source_revision": "4be09a1c77d2",
+      "hash": "4cd4d931d273f5b4"
+    },
+    "interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied": {
+      "concept_id": "code-promo-service:interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied",
+      "type": "Interface",
+      "lifecycle": "stable",
+      "trust_tier": "unverified",
+      "source_ref": "git:promo-service:src/main/java/com/example/promo/PromoService.java#publishPromoApplied",
+      "source_revision": "4be09a1c77d2",
+      "hash": "afe3711a556b90e8"
+    },
+    "modules/src/main/java/com/example/promo/PromoService.java": {
+      "concept_id": "code-promo-service:modules/src/main/java/com/example/promo/PromoService.java",
+      "type": "Module",
+      "lifecycle": "stable",
+      "trust_tier": "machine_confirmed",
+      "source_ref": "git:promo-service:src/main/java/com/example/promo/PromoService.java",
+      "source_revision": "4be09a1c77d2",
+      "hash": "140a40977c3279f6"
+    },
+    "rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10": {
+      "concept_id": "code-promo-service:rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10",
+      "type": "BusinessRule",
+      "lifecycle": "stable",
+      "trust_tier": "machine_confirmed",
+      "source_ref": "git:promo-service:src/main/resources/rules/promo-eligibility.yaml#NO_PROMO_ON_CLEARANCE/eligibility-54be10",
+      "source_revision": "4be09a1c77d2",
+      "hash": "c920897e1849291d"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": 1.0,
+    "questions": 2
+  }
+}

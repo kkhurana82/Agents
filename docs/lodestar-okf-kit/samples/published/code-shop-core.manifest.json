@@ -1,0 +1,42 @@
+{
+  "entry_group": "code-shop-core",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "code-repo@2",
+  "build_id": "code-shop-core-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "data/promo/promo_types.h/line_item_t": {
+      "concept_id": "code-shop-core:data/promo/promo_types.h/line_item_t",
+      "type": "DataEntity",
+      "lifecycle": "stable",
+      "trust_tier": "machine_confirmed",
+      "source_ref": "git:shop-core:promo/promo_types.h#line_item_t",
+      "source_revision": "9c1e2f7a4b0d",
+      "hash": "e6bfb3dad3829eac"
+    },
+    "modules/promo/clearance_rules.c": {
+      "concept_id": "code-shop-core:modules/promo/clearance_rules.c",
+      "type": "Module",
+      "lifecycle": "stable",
+      "trust_tier": "machine_confirmed",
+      "source_ref": "git:shop-core:promo/clearance_rules.c",
+      "source_revision": "9c1e2f7a4b0d",
+      "hash": "fc084888a69bad69"
+    },
+    "rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04": {
+      "concept_id": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04",
+      "type": "BusinessRule",
+      "lifecycle": "stable",
+      "trust_tier": "machine_confirmed",
+      "source_ref": "git:shop-core:promo/clearance_rules.c#check_clearance_promo/eligibility-445e04",
+      "source_revision": "9c1e2f7a4b0d",
+      "hash": "1a3e052614dfd957"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": 1.0,
+    "questions": 2
+  }
+}

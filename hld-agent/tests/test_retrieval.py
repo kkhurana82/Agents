@@ -33,7 +33,7 @@ def test_mcp_provider_stdio_roundtrip(root):
     """Real MCP session over stdio against the stub Stratum server."""
     prov = MCPSearchProvider(
         "stratum", "stdio", command=sys.executable, cmd_args=[str(root / "examples/stratum_stub_server.py")],
-        tool="search", args={"query": "{query}", "k": "{k}", "domain": "dcs"},
+        tool="search", args={"query": "{query}", "k": "{k}", "domain": "seating"},
         result={"items": "results", "snippet": "text", "kind": "artifact_type", "revision": "provenance.commit"},
         timeout_s=60)
     res = prov.search_many(["seat assignment idempotency", "party members PNR"], 2)

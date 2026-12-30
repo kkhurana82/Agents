@@ -1,0 +1,24 @@
+{
+  "entry_group": "wiki-shopops",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "wiki@1",
+  "build_id": "wiki-shopops-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "procedures/SHOPOPS/48213907": {
+      "concept_id": "wiki-shopops:procedures/SHOPOPS/48213907",
+      "type": "Procedure",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "confluence:SHOPOPS:48213907",
+      "source_revision": "7",
+      "hash": "a4877c86fbb0d817"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": 1.0,
+    "questions": 1
+  }
+}

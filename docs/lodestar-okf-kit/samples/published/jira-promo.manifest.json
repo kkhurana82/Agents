@@ -1,0 +1,33 @@
+{
+  "entry_group": "jira-promo",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "jira@1",
+  "build_id": "jira-promo-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "changes/PROMO-401": {
+      "concept_id": "jira-promo:changes/PROMO-401",
+      "type": "Change",
+      "lifecycle": "stable",
+      "trust_tier": "unverified",
+      "source_ref": "jira:PROMO-401",
+      "source_revision": "2026-10-02T11:20:00Z",
+      "hash": "bb368ef1a307a6b9"
+    },
+    "changes/PROMO-412": {
+      "concept_id": "jira-promo:changes/PROMO-412",
+      "type": "Change",
+      "lifecycle": "stable",
+      "trust_tier": "unverified",
+      "source_ref": "jira:PROMO-412",
+      "source_revision": "2026-10-02T11:20:00Z",
+      "hash": "fea50fcde0434aab"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": 1.0,
+    "questions": 1
+  }
+}

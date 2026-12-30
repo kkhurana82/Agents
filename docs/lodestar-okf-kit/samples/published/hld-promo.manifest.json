@@ -1,0 +1,33 @@
+{
+  "entry_group": "hld-promo",
+  "project": "acme-lodestar",
+  "location": "us-central1",
+  "profile": "arch-doc@1",
+  "build_id": "hld-promo-20261124T180000Z",
+  "ontology_version": "1.1",
+  "concepts": {
+    "decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table": {
+      "concept_id": "hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table",
+      "type": "Decision",
+      "lifecycle": "stable",
+      "trust_tier": "human_reviewed",
+      "source_ref": "hld:HLD-PROMO-002#dec-promo-eligibility-rules-table",
+      "source_revision": "a77d01c3e9f2",
+      "hash": "b705c8ac4b8b3c1e"
+    },
+    "designs/HLD-PROMO-002/des-promo-eligibility-service": {
+      "concept_id": "hld-promo:designs/HLD-PROMO-002/des-promo-eligibility-service",
+      "type": "Design",
+      "lifecycle": "stable",
+      "trust_tier": "unverified",
+      "source_ref": "hld:HLD-PROMO-002#des-promo-eligibility-service",
+      "source_revision": "a77d01c3e9f2",
+      "hash": "ae69fb1fc0c119d9"
+    }
+  },
+  "recall": {
+    "k": 3,
+    "score": 1.0,
+    "questions": 1
+  }
+}
