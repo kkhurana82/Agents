@@ -1,0 +1,11 @@
+# SYNTHETIC SAMPLE
+openapi: 3.0.3
+info: { title: Promo API, version: 1.4.0 }
+paths:
+  /carts/{cartId}/promo:
+    post:
+      operationId: applyPromo
+      summary: Apply a promo code; rejects with PROMO_CLR when it would discount a clearance item.
+      responses:
+        "200": { description: Promo code applied }
+        "422": { description: Promo code not allowed (reason code, e.g. PROMO_CLR) }

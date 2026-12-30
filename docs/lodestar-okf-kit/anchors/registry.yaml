@@ -1,0 +1,48 @@
+# Anchor registry: canonical IDs every build must resolve to.
+# Synthetic sample content. Aliases are what adapters match on (repo names,
+# Jira project keys and components, Confluence spaces and labels, acronyms).
+# An alias used directly as an anchor in a concept is a build error: the gate
+# tells the build which canonical ID to use instead.
+registry_version: "1.0"
+
+anchors:
+  - id: domain:order-management
+    title: Order Management
+    description: Carts, promotions, checkout and orders for the online shop.
+    aliases: [order management, OM]
+
+  - id: system:storefront
+    title: Storefront
+    description: The system that runs the online shop's catalogue, cart, promotions and checkout.
+    domain: domain:order-management
+    aliases: [storefront, shop-core, SHOPOPS, PROMO]
+
+  - id: component:storefront.promotions
+    title: Promotions
+    description: Applies promo codes to carts, enforcing promo eligibility rules.
+    system: system:storefront
+    aliases: [promotions, promo, promo-service, Promotions]
+
+  - id: component:storefront.checkout
+    title: Checkout
+    description: Cart checkout flow, including payment and final price checks.
+    system: system:storefront
+    aliases: [checkout, CHK]
+
+  - id: capability:promo-eligibility
+    title: Promo eligibility
+    description: Deciding which cart items a promo code may discount.
+    system: system:storefront
+    aliases: [promo eligibility, promo restrictions]
+
+  - id: term:clearance-item
+    title: Clearance item
+    description: An item sold at a clearance price, marked as final sale (CLR).
+    domain: domain:order-management
+    aliases: [clearance, clearance item, CLR]
+
+  - id: term:promo-code
+    title: Promo code
+    description: A code a customer enters to get a discount on the cart.
+    domain: domain:order-management
+    aliases: [promo code, coupon, voucher]

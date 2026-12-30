@@ -1,0 +1,27 @@
+# Golden questions for the promo-eligibility area. Each build is scored only on
+# the expectations that live in that build (see lodestar_okf/recall.py).
+questions:
+  - q: Can a promo code discount a clearance item?
+    expect:
+      - code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04
+      - brd-promo:requirements/BRD-PROMO/BR-PROMO-014
+      - brd-promo:rules/BRD-PROMO/BR-PROMO-014/eligibility-631276
+  - q: Why are promo eligibility rules moving to a rules table?
+    expect:
+      - hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table
+  - q: What changed in the clearance promo check in release 2026.10?
+    expect:
+      - jira-promo:changes/PROMO-412
+  - q: How does a support agent handle a promo code rejected on a clearance item?
+    expect:
+      - wiki-shopops:procedures/SHOPOPS/48213907
+  - q: Which cart line field marks a clearance item?
+    expect:
+      - code-shop-core:data/promo/promo_types.h/line_item_t
+  - q: Which rules-table row replaces the legacy clearance promo check in the promotions service?
+    expect:
+      - code-promo-service:rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10
+  - q: Which Pub/Sub topic carries promo-applied events and how is it provisioned?
+    expect:
+      - code-promo-service:infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied
+      - code-promo-service:interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied

@@ -1,0 +1,310 @@
+{
+  "anchors/capability/promo-eligibility": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/capability/promo-eligibility",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/capability",
+    "entrySource": {
+      "displayName": "Promo eligibility",
+      "description": "Deciding which cart items a promo code may discount."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/capability/promo-eligibility",
+          "concept_type": "Capability",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:capability:promo-eligibility",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "capability"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Capability** · order-management\n> **Source:** `registry:capability:promo-eligibility` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Promo eligibility\n\nDeciding which cart items a promo code may discount.\n\n**Also known as:** `promo eligibility`, `promo restrictions`\n\n## OKF Metadata\n\n```yaml\ntype: Capability\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/component/storefront.checkout": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component/storefront.checkout",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component",
+    "entrySource": {
+      "displayName": "Checkout",
+      "description": "Cart checkout flow, including payment and final price checks."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/component/storefront.checkout",
+          "concept_type": "Component",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:component:storefront.checkout",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "component"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Component** · order-management\n> **Source:** `registry:component:storefront.checkout` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Checkout\n\nCart checkout flow, including payment and final price checks.\n\n**Also known as:** `checkout`, `CHK`\n\n## OKF Metadata\n\n```yaml\ntype: Component\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/component/storefront.promotions": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component/storefront.promotions",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/component",
+    "entrySource": {
+      "displayName": "Promotions",
+      "description": "Applies promo codes to carts, enforcing promo eligibility rules."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/component/storefront.promotions",
+          "concept_type": "Component",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:component:storefront.promotions",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "component"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Component** · order-management\n> **Source:** `registry:component:storefront.promotions` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Promotions\n\nApplies promo codes to carts, enforcing promo eligibility rules.\n\n**Also known as:** `promotions`, `promo`, `promo-service`, `Promotions`\n\n## OKF Metadata\n\n```yaml\ntype: Component\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/domain/order-management": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/domain/order-management",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/domain",
+    "entrySource": {
+      "displayName": "Order Management",
+      "description": "Carts, promotions, checkout and orders for the online shop."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/domain/order-management",
+          "concept_type": "Domain",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:domain:order-management",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "domain"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Domain** · order-management\n> **Source:** `registry:domain:order-management` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Order Management\n\nCarts, promotions, checkout and orders for the online shop.\n\n**Also known as:** `order management`, `OM`\n\n## OKF Metadata\n\n```yaml\ntype: Domain\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/system/storefront": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/system/storefront",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/system",
+    "entrySource": {
+      "displayName": "Storefront",
+      "description": "The system that runs the online shop's catalogue, cart, promotions and checkout."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/system/storefront",
+          "concept_type": "System",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:system:storefront",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "system"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **System** · order-management\n> **Source:** `registry:system:storefront` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Storefront\n\nThe system that runs the online shop's catalogue, cart, promotions and checkout.\n\n**Also known as:** `storefront`, `shop-core`, `SHOPOPS`, `PROMO`\n\n## OKF Metadata\n\n```yaml\ntype: System\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/term/clearance-item": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term/clearance-item",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term",
+    "entrySource": {
+      "displayName": "Clearance item",
+      "description": "An item sold at a clearance price, marked as final sale (CLR)."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/term/clearance-item",
+          "concept_type": "Term",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:term:clearance-item",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "term"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Term** · order-management\n> **Source:** `registry:term:clearance-item` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Clearance item\n\nAn item sold at a clearance price, marked as final sale (CLR).\n\n**Also known as:** `clearance`, `clearance item`, `CLR`\n\n## OKF Metadata\n\n```yaml\ntype: Term\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "anchors/term/promo-code": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term/promo-code",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/anchors/term",
+    "entrySource": {
+      "displayName": "Promo code",
+      "description": "A code a customer enters to get a discount on the cart."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "lodestar-registry:anchors/term/promo-code",
+          "concept_type": "Term",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "source_kind": "registry",
+          "source_system": "git",
+          "source_ref": "registry:term:promo-code",
+          "source_revision": "reg-v1.0",
+          "extraction": "human",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-07-01T00:00:00Z",
+          "owner_team": "team:lodestar-registry",
+          "build_id": "lodestar-registry-20261124T180000Z",
+          "profile": "registry@1",
+          "ontology_version": "1.1"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "term"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Term** · order-management\n> **Source:** `registry:term:promo-code` @ `reg-v1.0` · extraction: human\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-07-01\n<!-- /lodestar:header -->\n\n# Promo code\n\nA code a customer enters to get a discount on the cart.\n\n**Also known as:** `promo code`, `coupon`, `voucher`\n\n## OKF Metadata\n\n```yaml\ntype: Term\nstatus: stable\ngenerated:\n  by: human:registry-owners\n  at: 2026-07-01T00:00:00Z\nverified:\n  - by: human:registry-owners\n    at: 2026-07-01T00:00:00Z\nsources:\n  - id: reg\n    resource: anchors/registry.yaml\n    title: Lodestar anchor registry\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/lodestar-registry/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "Lodestar anchor registry",
+      "description": "Canonical domains, systems, components, capabilities and terms every Lodestar bundle anchors to. Use it to resolve names and aliases."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# Lodestar anchor registry\n\n## Capability\n\n* [Promo eligibility](/anchors/capability/promo-eligibility.md) - Deciding which cart items a promo code may discount.\n\n## Component\n\n* [Checkout](/anchors/component/storefront.checkout.md) - Cart checkout flow, including payment and final price checks.\n* [Promotions](/anchors/component/storefront.promotions.md) - Applies promo codes to carts, enforcing promo eligibility rules.\n\n## Domain\n\n* [Order Management](/anchors/domain/order-management.md) - Carts, promotions, checkout and orders for the online shop.\n\n## System\n\n* [Storefront](/anchors/system/storefront.md) - The system that runs the online shop's catalogue, cart, promotions and checkout.\n\n## Term\n\n* [Clearance item](/anchors/term/clearance-item.md) - An item sold at a clearance price, marked as final sale (CLR).\n* [Promo code](/anchors/term/promo-code.md) - A code a customer enters to get a discount on the cart.\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

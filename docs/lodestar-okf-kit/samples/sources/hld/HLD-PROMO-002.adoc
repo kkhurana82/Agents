@@ -1,0 +1,25 @@
+= HLD: Promotions Modernisation
+:doc-id: HLD-PROMO-002
+:system: system:storefront
+:component: component:storefront.promotions
+// SYNTHETIC SAMPLE written from the HLD AsciiDoc template.
+
+[[ctx-overview]]
+== Context
+Promo eligibility checks are hard-coded in promo C functions and are hard to
+change without a release.
+
+[[dec-promo-eligibility-rules-table]]
+=== Decision: promo eligibility rules move to a rules table
+Status:: Accepted (2026-08-20)
+Context:: Eligibility checks such as no-promo-on-clearance are coded per function.
+Decision:: Express promo eligibility rules as rows in the modernised promotions
+service's rules table. Legacy C checks stay authoritative until cut-over.
+Consequences:: Rules become data with owners and effective dates; every legacy
+rule needs a one-to-one migration and parity test.
+
+[[des-promo-eligibility-service]]
+=== Design: promo eligibility evaluation
+The promotions service loads active rules for the store, evaluates them per
+cart line and returns the first reject reason. Clearance and category rules
+are evaluated before price-threshold rules.

@@ -3,7 +3,7 @@
 ## Context
 Passengers ask for seats in natural language ("window seat near my colleague, not in the last rows").
 Agents translate these by hand today. We want a service that turns a request into a valid seat assignment
-using the existing DCS seat map and seat assignment rules.
+using the existing seat map and seat assignment rules.
 
 ## Goals
 - Reduce agent handling time for seat change requests

@@ -26,8 +26,8 @@ def setup(root):
     template = parse_template(root / "templates/sample_hld_template.adoc")
     providers = [
         LocalDocsProvider("local-kb", [root / "examples/kb"]),
-        MCPSearchProvider("stratum", "stdio", command=sys.executable,
-                          cmd_args=[str(root / "examples/stratum_stub_server.py")],
+        MCPSearchProvider("lodestar", "stdio", command=sys.executable,
+                          cmd_args=[str(root / "examples/lodestar_stub_server.py")],
                           args={"query": "{query}", "k": "{k}"},
                           result={"items": "results", "snippet": "text", "kind": "artifact_type",
                                   "revision": "provenance.commit"}, timeout_s=60),
@@ -87,7 +87,7 @@ def test_end_to_end_with_interrupts(setup, tmp_path):
     cited = set(re.findall(r"<<(EV-\d+)>>", doc))
     anchors = set(re.findall(r"\[\[(EV-\d+),", doc))
     assert cited and cited <= anchors
-    assert any(st["evidence"][e]["source"] == "stratum" for e in cited)
+    assert any(st["evidence"][e]["source"] == "lodestar" for e in cited)
     assert review["requirements_covered"] == f"{len(st['brief']['requirements'])}/{len(st['brief']['requirements'])}"
 
     # failed provider degrades but is reported

@@ -1,0 +1,7 @@
+# SYNTHETIC SAMPLE. Promo eligibility rules as data (per HLD-PROMO-002).
+rules:
+  - id: NO_PROMO_ON_CLEARANCE
+    when: { item.clearance: true, cart.promo_applied: true }
+    reject: PROMO_CLR
+    owner: team:promotions
+    effective_from: 2026-10-01

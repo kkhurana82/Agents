@@ -1,0 +1,205 @@
+{
+  "data/promo/promo_types.h/line_item_t": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/data/promo/promo_types.h/line_item_t",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/data/promo/promo_types.h",
+    "entrySource": {
+      "displayName": "line_item_t cart line record",
+      "description": "Cart line record used by the promotions code; the ITEM_FLAG_CLEARANCE bit in flags marks a clearance item."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-shop-core:data/promo/promo_types.h/line_item_t",
+          "concept_type": "DataEntity",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:shop-core:promo/promo_types.h#line_item_t",
+          "source_revision": "9c1e2f7a4b0d",
+          "source_url": "https://git.example.com/shop-core/blob/9c1e2f7a4b0d/promo/promo_types.h",
+          "extraction": "deterministic",
+          "trust_tier": "machine_confirmed",
+          "valid_from": "2026-09-14T08:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-shop-core-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "term:clearance-item"
+          ]
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "data-entity"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Data Entity** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:shop-core:promo/promo_types.h#line_item_t` @ `9c1e2f7a4b0d` · extraction: deterministic\n> **Trust:** machine_confirmed · **Status:** stable · **Valid from:** 2026-09-14\n> **Also about:** `term:clearance-item`\n<!-- /lodestar:header -->\n\n# Schema\n\n| Field | Type | Meaning |\n|---|---|---|\n| sku | char[16] | Item SKU |\n| qty | int | Quantity in the cart |\n| flags | unsigned short | ITEM_FLAG_* bits; ITEM_FLAG_CLEARANCE marks a clearance item |\n\n## OKF Metadata\n\n```yaml\ntype: Data Entity\ntags:\n  - clearance\nstatus: stable\ngenerated:\n  by: lodestar-c-extractor/0.4\n  at: 2026-09-14T08:00:00Z\nverified:\n  - by: process:lodestar-rule-check\n    at: 2026-11-24T18:05:00Z\nsources:\n  - id: hdr\n    resource: https://git.example.com/shop-core/blob/9c1e2f7a4b0d/promo/promo_types.h\n    title: promo/promo_types.h\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "Code: shop-core (legacy C)",
+      "description": "Legacy storefront promotions code: modules, promo eligibility rules and record layouts. Use it for how the legacy storefront enforces promo rules."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# Code: shop-core (legacy C)\n\n## Business Rule\n\n* [Promo code may not discount a clearance item](/rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04.md) - check_clearance_promo rejects a promo discount (PROMO_REJ_CLEARANCE) on a cart line marked as clearance.\n\n## Data Entity\n\n* [line_item_t cart line record](/data/promo/promo_types.h/line_item_t.md) - Cart line record used by the promotions code; the ITEM_FLAG_CLEARANCE bit in flags marks a clearance item.\n\n## Module\n\n* [promo/clearance_rules.c](/modules/promo/clearance_rules.c.md) - Clearance-related promo eligibility checks called when a promo code is applied.\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "modules/promo/clearance_rules.c": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/modules/promo/clearance_rules.c",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/modules/promo",
+    "entrySource": {
+      "displayName": "promo/clearance_rules.c",
+      "description": "Clearance-related promo eligibility checks called when a promo code is applied."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-shop-core:modules/promo/clearance_rules.c",
+          "concept_type": "Module",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:shop-core:promo/clearance_rules.c",
+          "source_revision": "9c1e2f7a4b0d",
+          "source_url": "https://git.example.com/shop-core/blob/9c1e2f7a4b0d/promo/clearance_rules.c",
+          "extraction": "deterministic",
+          "trust_tier": "machine_confirmed",
+          "valid_from": "2026-09-14T08:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-shop-core-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "term:clearance-item"
+          ],
+          "relations": [
+            {
+              "rel": "enforces",
+              "target": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04"
+            },
+            {
+              "rel": "reads",
+              "target": "code-shop-core:data/promo/promo_types.h/line_item_t"
+            }
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-module": {
+        "data": {
+          "language": "c",
+          "module_kind": "program"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "module"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Module** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:shop-core:promo/clearance_rules.c` @ `9c1e2f7a4b0d` · extraction: deterministic\n> **Trust:** machine_confirmed · **Status:** stable · **Valid from:** 2026-09-14\n> **Also about:** `term:clearance-item`\n> **Relations:** enforces `code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04`; reads `code-shop-core:data/promo/promo_types.h/line_item_t`\n<!-- /lodestar:header -->\n\n# Purpose\n\nHolds clearance-related promo eligibility checks. Applying a promo code calls\n`check_clearance_promo()` for each cart line before the discount is committed.\n\n# Functions\n\n* `check_clearance_promo(cart, item)` - rejects a promo discount on clearance items.\n\n## OKF Metadata\n\n```yaml\ntype: Module\ntags:\n  - promo-eligibility\n  - clearance\nstatus: stable\ngenerated:\n  by: lodestar-c-extractor/0.4\n  at: 2026-09-14T08:00:00Z\nverified:\n  - by: process:lodestar-rule-check\n    at: 2026-11-24T18:05:00Z\nsources:\n  - id: code\n    resource: https://git.example.com/shop-core/blob/9c1e2f7a4b0d/promo/clearance_rules.c\n    title: promo/clearance_rules.c\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-shop-core/entries/rules/promo/clearance_rules.c/check_clearance_promo",
+    "entrySource": {
+      "displayName": "Promo code may not discount a clearance item",
+      "description": "check_clearance_promo rejects a promo discount (PROMO_REJ_CLEARANCE) on a cart line marked as clearance."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04",
+          "concept_type": "BusinessRule",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "primary_capability": "capability:promo-eligibility",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:shop-core:promo/clearance_rules.c#check_clearance_promo/eligibility-445e04",
+          "source_revision": "9c1e2f7a4b0d",
+          "source_url": "https://git.example.com/shop-core/blob/9c1e2f7a4b0d/promo/clearance_rules.c#L9-L16",
+          "extraction": "deterministic",
+          "trust_tier": "machine_confirmed",
+          "valid_from": "2026-09-14T08:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-shop-core-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility",
+            "term:clearance-item",
+            "term:promo-code"
+          ],
+          "relations": [
+            {
+              "rel": "implements",
+              "target": "brd-promo:requirements/BRD-PROMO/BR-PROMO-014"
+            },
+            {
+              "rel": "governed_by",
+              "target": "hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table"
+            }
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-rule": {
+        "data": {
+          "rule_kind": "eligibility",
+          "enforcement": "code"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "business-rule"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Business Rule** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:shop-core:promo/clearance_rules.c#check_clearance_promo/eligibility-445e04` @ `9c1e2f7a4b0d` · extraction: deterministic\n> **Trust:** machine_confirmed · **Status:** stable · **Valid from:** 2026-09-14\n> **Also about:** `capability:promo-eligibility`, `term:clearance-item`, `term:promo-code`\n> **Relations:** implements `brd-promo:requirements/BRD-PROMO/BR-PROMO-014`; governed by `hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table`\n<!-- /lodestar:header -->\n\n# Rule\n\nIf the cart line has `ITEM_FLAG_CLEARANCE` set and the cart has a promo code\napplied, the discount on that line is rejected with `PROMO_REJ_CLEARANCE` (41).[^code]\n\n# Condition\n\n```c\nitem->flags & ITEM_FLAG_CLEARANCE && cart->promo_applied\n```\n\n# Where it runs\n\n`check_clearance_promo()` in `promo/clearance_rules.c`, part of\n[the clearance rules module](/modules/promo/clearance_rules.c.md).\n\n[^code]: promo/clearance_rules.c lines 9-16 at 9c1e2f7\n\n## OKF Metadata\n\n```yaml\ntype: Business Rule\ntags:\n  - promo-eligibility\n  - clearance\n  - promo-code\nstatus: stable\ngenerated:\n  by: lodestar-c-extractor/0.4\n  at: 2026-09-14T08:00:00Z\nverified:\n  - by: process:lodestar-rule-check\n    at: 2026-11-24T18:05:00Z\nsources:\n  - id: code\n    resource: https://git.example.com/shop-core/blob/9c1e2f7a4b0d/promo/clearance_rules.c#L9-L16\n    title: promo/clearance_rules.c\n    last_modified: 2026-09-14T08:00:00Z\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

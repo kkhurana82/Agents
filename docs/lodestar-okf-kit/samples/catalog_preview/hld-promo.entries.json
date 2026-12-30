@@ -1,0 +1,138 @@
+{
+  "decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/hld-promo/entries/decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/hld-promo/entries/decisions/HLD-PROMO-002",
+    "entrySource": {
+      "displayName": "Promo eligibility rules move to a rules table",
+      "description": "Promo eligibility checks become rows in the modernised promotions service's rules table; legacy C checks stay authoritative until cut-over."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table",
+          "concept_type": "Decision",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "primary_capability": "capability:promo-eligibility",
+          "source_kind": "arch_doc",
+          "source_system": "git",
+          "source_ref": "hld:HLD-PROMO-002#dec-promo-eligibility-rules-table",
+          "source_revision": "a77d01c3e9f2",
+          "source_url": "https://git.example.com/arch-docs/blob/a77d01c/HLD-PROMO-002.adoc",
+          "extraction": "template",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-08-20T00:00:00Z",
+          "owner_team": "team:shop-architecture",
+          "build_id": "hld-promo-20261124T180000Z",
+          "profile": "arch-doc@1",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility"
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-decision": {
+        "data": {
+          "decision_status": "accepted",
+          "decided_on": "2026-08-20T00:00:00Z"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "decision"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Decision** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `hld:HLD-PROMO-002#dec-promo-eligibility-rules-table` @ `a77d01c3e9f2` · extraction: template\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-08-20\n> **Also about:** `capability:promo-eligibility`\n<!-- /lodestar:header -->\n\n# Decision\n\nExpress promo eligibility rules as rows in the modernised promotions service's\nrules table. Legacy C checks stay authoritative until cut-over.[^hld]\n\n# Context\n\nEligibility checks such as no-promo-on-clearance are hard-coded per C function,\nso every change needs a release.\n\n# Consequences\n\nRules become data with owners and effective dates. Every legacy rule needs a\none-to-one migration and a parity test.\n\n[^hld]: HLD-PROMO-002, section dec-promo-eligibility-rules-table\n\n## OKF Metadata\n\n```yaml\ntype: Decision\ntags:\n  - promo-eligibility\n  - modernisation\nstatus: stable\ngenerated:\n  by: lodestar-hld-adapter/0.2\n  at: 2026-08-20T00:00:00Z\nverified:\n  - by: human:arch-review-board\n    at: 2026-08-21T10:00:00Z\nsources:\n  - id: hld\n    resource: https://git.example.com/arch-docs/blob/a77d01c/HLD-PROMO-002.adoc\n    title: HLD-PROMO-002 Promotions Modernisation\n    author: team:shop-architecture\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "designs/HLD-PROMO-002/des-promo-eligibility-service": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/hld-promo/entries/designs/HLD-PROMO-002/des-promo-eligibility-service",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/hld-promo/entries/designs/HLD-PROMO-002",
+    "entrySource": {
+      "displayName": "Promo eligibility evaluation in the promotions service",
+      "description": "The promotions service evaluates active eligibility rules per cart line and returns the first reject reason."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "hld-promo:designs/HLD-PROMO-002/des-promo-eligibility-service",
+          "concept_type": "Design",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "arch_doc",
+          "source_system": "git",
+          "source_ref": "hld:HLD-PROMO-002#des-promo-eligibility-service",
+          "source_revision": "a77d01c3e9f2",
+          "source_url": "https://git.example.com/arch-docs/blob/a77d01c/HLD-PROMO-002.adoc",
+          "extraction": "template",
+          "trust_tier": "unverified",
+          "valid_from": "2026-08-20T00:00:00Z",
+          "owner_team": "team:shop-architecture",
+          "build_id": "hld-promo-20261124T180000Z",
+          "profile": "arch-doc@1",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility"
+          ],
+          "relations": [
+            {
+              "rel": "governed_by",
+              "target": "hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table"
+            },
+            {
+              "rel": "describes",
+              "target": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04"
+            }
+          ]
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "design"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Design** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `hld:HLD-PROMO-002#des-promo-eligibility-service` @ `a77d01c3e9f2` · extraction: template\n> **Trust:** unverified · **Status:** stable · **Valid from:** 2026-08-20\n> **Also about:** `capability:promo-eligibility`\n> **Relations:** governed by `hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table`; describes `code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04`\n<!-- /lodestar:header -->\n\n# Design\n\nThe promotions service loads active rules for the store, evaluates them per\ncart line and returns the first reject reason. Clearance and category rules\nrun before price-threshold rules.\n\n## OKF Metadata\n\n```yaml\ntype: Design\ntags:\n  - promo-eligibility\nstatus: stable\ngenerated:\n  by: lodestar-hld-adapter/0.2\n  at: 2026-08-20T00:00:00Z\nsources:\n  - id: hld\n    resource: https://git.example.com/arch-docs/blob/a77d01c/HLD-PROMO-002.adoc\n    title: HLD-PROMO-002 Promotions Modernisation\n    author: team:shop-architecture\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/hld-promo/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "HLD: HLD-PROMO-002",
+      "description": "Promotions modernisation decisions and designs. Use it for why promo eligibility is moving to a rules table."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# HLD: HLD-PROMO-002\n\n## Decision\n\n* [Promo eligibility rules move to a rules table](/decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table.md) - Promo eligibility checks become rows in the modernised promotions service's rules table; legacy C checks stay authoritative until cut-over.\n\n## Design\n\n* [Promo eligibility evaluation in the promotions service](/designs/HLD-PROMO-002/des-promo-eligibility-service.md) - The promotions service evaluates active eligibility rules per cart line and returns the first reject reason.\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

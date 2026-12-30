@@ -1,0 +1,328 @@
+{
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "Code: promo-service (Java, OpenAPI, Terraform)",
+      "description": "Modernised promotions service: rules table, REST API, events and the GCP resources behind them. Use it for how the new promotions service works and is deployed."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# Code: promo-service (Java, OpenAPI, Terraform)\n\n## Business Rule\n\n* [NO_PROMO_ON_CLEARANCE: promo code may not discount a clearance item (rules table)](/rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10.md) - Rules-table row NO_PROMO_ON_CLEARANCE rejects a promo discount with PROMO_CLR on a clearance item.\n\n## Infra Resource\n\n* [Pub/Sub topic promo-applied](/infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied.md) - Terraform-managed GCP Pub/Sub topic that carries promo-applied events, retained for one day.\n\n## Interface\n\n* [POST /carts/{cartId}/promo (applyPromo)](/interfaces/api/promo-api.yaml/applyPromo.md) - REST operation that applies a promo code or returns 422 with a reason code such as PROMO_CLR.\n* [promo-applied event (publishPromoApplied)](/interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied.md) - Event published to Pub/Sub topic promo-applied after a promo code is applied.\n\n## Module\n\n* [PromoService (promotions service)](/modules/src/main/java/com/example/promo/PromoService.java.md) - Spring service that evaluates the promo rules table and publishes promo-applied events.\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/infra/terraform/pubsub.tf",
+    "entrySource": {
+      "displayName": "Pub/Sub topic promo-applied",
+      "description": "Terraform-managed GCP Pub/Sub topic that carries promo-applied events, retained for one day."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-promo-service:infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied",
+          "concept_type": "InfraResource",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:promo-service:terraform/pubsub.tf#google_pubsub_topic.promo_applied",
+          "source_revision": "4be09a1c77d2",
+          "extraction": "deterministic",
+          "trust_tier": "unverified",
+          "valid_from": "2026-10-01T00:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-promo-service-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions"
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-infra": {
+        "data": {
+          "tool": "terraform",
+          "provider": "gcp",
+          "resource_kind": "google_pubsub_topic"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "infra-resource"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Infra Resource** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:promo-service:terraform/pubsub.tf#google_pubsub_topic.promo_applied` @ `4be09a1c77d2` · extraction: deterministic\n> **Trust:** unverified · **Status:** stable · **Valid from:** 2026-10-01\n<!-- /lodestar:header -->\n\n# Resource\n\n`google_pubsub_topic.promo_applied` in `terraform/pubsub.tf`.\n\n| Attribute | Value |\n|---|---|\n| name | promo-applied |\n| message_retention_duration | 86400s |\n| labels | system=storefront, component=promotions |\n\n## OKF Metadata\n\n```yaml\ntype: Infra Resource\nstatus: stable\ngenerated:\n  by: lodestar-terraform-extractor/0.1\n  at: 2026-10-01T00:00:00Z\nsources:\n  - id: tf\n    resource: https://git.example.com/promo-service/blob/4be09a1c77d2/terraform/pubsub.tf\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "interfaces/api/promo-api.yaml/applyPromo": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/interfaces/api/promo-api.yaml/applyPromo",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/interfaces/api/promo-api.yaml",
+    "entrySource": {
+      "displayName": "POST /carts/{cartId}/promo (applyPromo)",
+      "description": "REST operation that applies a promo code or returns 422 with a reason code such as PROMO_CLR."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-promo-service:interfaces/api/promo-api.yaml/applyPromo",
+          "concept_type": "Interface",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:promo-service:api/promo-api.yaml#applyPromo",
+          "source_revision": "4be09a1c77d2",
+          "extraction": "deterministic",
+          "trust_tier": "unverified",
+          "valid_from": "2026-10-01T00:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-promo-service-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions"
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-interface": {
+        "data": {
+          "protocol": "rest",
+          "direction": "inbound"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "interface"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Interface** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:promo-service:api/promo-api.yaml#applyPromo` @ `4be09a1c77d2` · extraction: deterministic\n> **Trust:** unverified · **Status:** stable · **Valid from:** 2026-10-01\n<!-- /lodestar:header -->\n\n# Contract\n\n`POST /carts/{cartId}/promo`, operationId `applyPromo`, Promo API 1.4.0.\n\n| Status | Meaning |\n|---|---|\n| 200 | Promo code applied |\n| 422 | Promo code not allowed, with a reason code (for example `PROMO_CLR`) |\n\n## OKF Metadata\n\n```yaml\ntype: Interface\ntags:\n  - promo-eligibility\nstatus: stable\ngenerated:\n  by: lodestar-openapi-extractor/0.1\n  at: 2026-10-01T00:00:00Z\nsources:\n  - id: spec\n    resource: https://git.example.com/promo-service/blob/4be09a1c77d2/api/promo-api.yaml\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/interfaces/src/main/java/com/example/promo/PromoService.java",
+    "entrySource": {
+      "displayName": "promo-applied event (publishPromoApplied)",
+      "description": "Event published to Pub/Sub topic promo-applied after a promo code is applied."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-promo-service:interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied",
+          "concept_type": "Interface",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:promo-service:src/main/java/com/example/promo/PromoService.java#publishPromoApplied",
+          "source_revision": "4be09a1c77d2",
+          "extraction": "deterministic",
+          "trust_tier": "unverified",
+          "valid_from": "2026-10-01T00:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-promo-service-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions"
+          ],
+          "relations": [
+            {
+              "rel": "provisioned_by",
+              "target": "code-promo-service:infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied"
+            }
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-interface": {
+        "data": {
+          "protocol": "pubsub",
+          "direction": "outbound"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "interface"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Interface** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:promo-service:src/main/java/com/example/promo/PromoService.java#publishPromoApplied` @ `4be09a1c77d2` · extraction: deterministic\n> **Trust:** unverified · **Status:** stable · **Valid from:** 2026-10-01\n> **Relations:** provisioned by `code-promo-service:infra/terraform/pubsub.tf/google_pubsub_topic.promo_applied`\n<!-- /lodestar:header -->\n\n# Contract\n\nPublished by `PromoService.applyPromo()` after a promo code is applied.\n\n## OKF Metadata\n\n```yaml\ntype: Interface\nstatus: stable\ngenerated:\n  by: lodestar-java-extractor/0.1\n  at: 2026-10-01T00:00:00Z\nsources:\n  - id: src\n    resource: https://git.example.com/promo-service/blob/4be09a1c77d2/src/main/java/com/example/promo/PromoService.java\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "modules/src/main/java/com/example/promo/PromoService.java": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/modules/src/main/java/com/example/promo/PromoService.java",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/modules/src/main/java/com/example/promo",
+    "entrySource": {
+      "displayName": "PromoService (promotions service)",
+      "description": "Spring service that evaluates the promo rules table and publishes promo-applied events."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-promo-service:modules/src/main/java/com/example/promo/PromoService.java",
+          "concept_type": "Module",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:promo-service:src/main/java/com/example/promo/PromoService.java",
+          "source_revision": "4be09a1c77d2",
+          "extraction": "deterministic",
+          "trust_tier": "machine_confirmed",
+          "valid_from": "2026-10-01T00:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-promo-service-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility"
+          ],
+          "relations": [
+            {
+              "rel": "enforces",
+              "target": "code-promo-service:rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10"
+            },
+            {
+              "rel": "exposes",
+              "target": "code-promo-service:interfaces/api/promo-api.yaml/applyPromo"
+            },
+            {
+              "rel": "calls",
+              "target": "code-promo-service:interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied"
+            }
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-module": {
+        "data": {
+          "language": "java",
+          "module_kind": "service"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "module"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Module** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:promo-service:src/main/java/com/example/promo/PromoService.java` @ `4be09a1c77d2` · extraction: deterministic\n> **Trust:** machine_confirmed · **Status:** stable · **Valid from:** 2026-10-01\n> **Also about:** `capability:promo-eligibility`\n> **Relations:** enforces `code-promo-service:rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10`; exposes `code-promo-service:interfaces/api/promo-api.yaml/applyPromo`; calls `code-promo-service:interfaces/src/main/java/com/example/promo/PromoService.java/publishPromoApplied`\n<!-- /lodestar:header -->\n\n# Purpose\n\n`applyPromo()` asks the rules table for the first reject reason. If there is\nnone, it applies the promo code and publishes a `promo-applied` event.\n\n## OKF Metadata\n\n```yaml\ntype: Module\ntags:\n  - promo-eligibility\nstatus: stable\ngenerated:\n  by: lodestar-java-extractor/0.1\n  at: 2026-10-01T00:00:00Z\nverified:\n  - by: process:lodestar-parity-check\n    at: 2026-11-24T18:05:00Z\nsources:\n  - id: src\n    resource: https://git.example.com/promo-service/blob/4be09a1c77d2/src/main/java/com/example/promo/PromoService.java\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/code-promo-service/entries/rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE",
+    "entrySource": {
+      "displayName": "NO_PROMO_ON_CLEARANCE: promo code may not discount a clearance item (rules table)",
+      "description": "Rules-table row NO_PROMO_ON_CLEARANCE rejects a promo discount with PROMO_CLR on a clearance item."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "code-promo-service:rules/src/main/resources/rules/promo-eligibility.yaml/NO_PROMO_ON_CLEARANCE/eligibility-54be10",
+          "concept_type": "BusinessRule",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "primary_capability": "capability:promo-eligibility",
+          "source_kind": "code",
+          "source_system": "git",
+          "source_ref": "git:promo-service:src/main/resources/rules/promo-eligibility.yaml#NO_PROMO_ON_CLEARANCE/eligibility-54be10",
+          "source_revision": "4be09a1c77d2",
+          "extraction": "deterministic",
+          "trust_tier": "machine_confirmed",
+          "valid_from": "2026-10-01T00:00:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "code-promo-service-20261124T180000Z",
+          "profile": "code-repo@2",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility",
+            "term:clearance-item",
+            "term:promo-code"
+          ],
+          "relations": [
+            {
+              "rel": "implements",
+              "target": "brd-promo:requirements/BRD-PROMO/BR-PROMO-014"
+            },
+            {
+              "rel": "governed_by",
+              "target": "hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table"
+            },
+            {
+              "rel": "same_as",
+              "target": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04"
+            }
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-rule": {
+        "data": {
+          "rule_kind": "eligibility",
+          "enforcement": "config"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "business-rule"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Business Rule** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `git:promo-service:src/main/resources/rules/promo-eligibility.yaml#NO_PROMO_ON_CLEARANCE/eligibility-54be10` @ `4be09a1c77d2` · extraction: deterministic\n> **Trust:** machine_confirmed · **Status:** stable · **Valid from:** 2026-10-01\n> **Also about:** `capability:promo-eligibility`, `term:clearance-item`, `term:promo-code`\n> **Relations:** implements `brd-promo:requirements/BRD-PROMO/BR-PROMO-014`; governed by `hld-promo:decisions/HLD-PROMO-002/dec-promo-eligibility-rules-table`; same as `code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04`\n<!-- /lodestar:header -->\n\n# Rule\n\nRow `NO_PROMO_ON_CLEARANCE` in `rules/promo-eligibility.yaml`, effective\n2026-10-01: reject with `PROMO_CLR` when the item is on clearance and the cart\nhas a promo code applied.\n\n```text\nNO_PROMO_ON_CLEARANCE: item.clearance == true and cart.promo_applied == true -> reject PROMO_CLR\n```\n\nThis is the rules-table form of the legacy C check, per the HLD decision.\n\n## OKF Metadata\n\n```yaml\ntype: Business Rule\ntags:\n  - promo-eligibility\n  - clearance\n  - promo-code\nstatus: stable\ngenerated:\n  by: lodestar-rules-config-extractor/0.1\n  at: 2026-10-01T00:00:00Z\nverified:\n  - by: process:lodestar-parity-check\n    at: 2026-11-24T18:05:00Z\nsources:\n  - id: row\n    resource: https://git.example.com/promo-service/blob/4be09a1c77d2/src/main/resources/rules/promo-eligibility.yaml\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

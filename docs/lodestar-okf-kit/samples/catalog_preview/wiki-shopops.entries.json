@@ -1,0 +1,79 @@
+{
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/wiki-shopops/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "Wiki: SHOPOPS",
+      "description": "Storefront support runbooks. Use it for what a support agent does when a customer asks about an order."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# Wiki: SHOPOPS\n\n## Procedure\n\n* [Support: customer's promo code rejected on a clearance item](/procedures/SHOPOPS/48213907.md) - Support agent steps when a customer's promo code does not discount a clearance item.\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "procedures/SHOPOPS/48213907": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/wiki-shopops/entries/procedures/SHOPOPS/48213907",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/wiki-shopops/entries/procedures/SHOPOPS",
+    "entrySource": {
+      "displayName": "Support: customer's promo code rejected on a clearance item",
+      "description": "Support agent steps when a customer's promo code does not discount a clearance item."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "wiki-shopops:procedures/SHOPOPS/48213907",
+          "concept_type": "Procedure",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "source_kind": "wiki",
+          "source_system": "confluence",
+          "source_ref": "confluence:SHOPOPS:48213907",
+          "source_revision": "7",
+          "source_url": "https://wiki.example.com/pages/viewpage.action?pageId=48213907",
+          "extraction": "deterministic",
+          "trust_tier": "human_reviewed",
+          "valid_from": "2026-10-05T00:00:00Z",
+          "owner_team": "team:support-ops",
+          "build_id": "wiki-shopops-20261124T180000Z",
+          "profile": "wiki@1",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "term:clearance-item",
+            "term:promo-code"
+          ],
+          "relations": [
+            {
+              "rel": "describes",
+              "target": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04"
+            }
+          ]
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "procedure"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Procedure** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `confluence:SHOPOPS:48213907` @ `7` · extraction: deterministic\n> **Trust:** human_reviewed · **Status:** stable · **Valid from:** 2026-10-05\n> **Also about:** `term:clearance-item`, `term:promo-code`\n> **Relations:** describes `code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04`\n<!-- /lodestar:header -->\n\n# When to use\n\nThe cart shows reject `PROMO CLR`, or a customer asks why a promo code did not\ndiscount an item.\n\n# Steps\n\n1. Open the order in the support console and check which lines are clearance.\n2. Explain that clearance items take no further promo discount.\n3. The code still applies to the other lines. Do not override the clearance block.\n\n## OKF Metadata\n\n```yaml\ntype: Procedure\ntags:\n  - runbook\n  - clearance\n  - promo-code\nstatus: stable\ngenerated:\n  by: lodestar-confluence-adapter/0.2\n  at: 2026-10-05T00:00:00Z\nverified:\n  - by: human:support-lead\n    at: 2026-10-06T08:00:00Z\nsources:\n  - id: page\n    resource: https://wiki.example.com/pages/viewpage.action?pageId=48213907\n    title: \"SHOPOPS / Support: customer's promo code rejected on a clearance item\"\n    author: team:support-ops\n    usage_count: 312\n    last_modified: 2026-10-05T00:00:00Z\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

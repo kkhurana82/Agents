@@ -1,0 +1,142 @@
+{
+  "changes/PROMO-401": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/jira-promo/entries/changes/PROMO-401",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/jira-promo/entries/changes",
+    "entrySource": {
+      "displayName": "PROMO-401: Show promo-excluded items in the cart",
+      "description": "The cart marks items a promo code does not discount."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "jira-promo:changes/PROMO-401",
+          "concept_type": "Change",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "primary_capability": "capability:promo-eligibility",
+          "source_kind": "jira",
+          "source_system": "jira",
+          "source_ref": "jira:PROMO-401",
+          "source_revision": "2026-10-02T11:20:00Z",
+          "source_url": "https://jira.example.com/browse/PROMO-401",
+          "extraction": "deterministic",
+          "trust_tier": "unverified",
+          "valid_from": "2026-10-02T11:20:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "jira-promo-20261124T180000Z",
+          "profile": "jira@1",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility"
+          ],
+          "relations": []
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-change": {
+        "data": {
+          "change_status": "done",
+          "release": "2026.09"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "change"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Change** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `jira:PROMO-401` @ `2026-10-02T11:20:00Z` · extraction: deterministic\n> **Trust:** unverified · **Status:** stable · **Valid from:** 2026-10-02\n> **Also about:** `capability:promo-eligibility`\n<!-- /lodestar:header -->\n\n# Change\n\nThe cart marks items a promo code does not discount.\n\n# Work items\n\n* PROMO-402 (Story): Mark clearance items as promo-excluded in the cart\n\n## OKF Metadata\n\n```yaml\ntype: Change\ntags:\n  - promo-eligibility\nstatus: stable\ngenerated:\n  by: lodestar-jira-adapter/0.3\n  at: 2026-10-02T11:20:00Z\nsources:\n  - id: promo-401\n    resource: https://jira.example.com/browse/PROMO-401\n    title: PROMO-401\n  - id: promo-402\n    resource: https://jira.example.com/browse/PROMO-402\n    title: PROMO-402 Mark clearance items as promo-excluded in the cart\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "changes/PROMO-412": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/jira-promo/entries/changes/PROMO-412",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "parentEntry": "projects/acme-lodestar/locations/us-central1/entryGroups/jira-promo/entries/changes",
+    "entrySource": {
+      "displayName": "PROMO-412: Re-check promo eligibility when an item goes on clearance after the code is applied",
+      "description": "The clearance promo check now re-runs when an item in a discounted cart goes on clearance and on mobile app cart edits (release 2026.10)."
+    },
+    "aspects": {
+      "acme-lodestar.us-central1.lodestar-core": {
+        "data": {
+          "concept_id": "jira-promo:changes/PROMO-412",
+          "concept_type": "Change",
+          "lifecycle": "stable",
+          "domain": "order-management",
+          "primary_system": "system:storefront",
+          "primary_component": "component:storefront.promotions",
+          "primary_capability": "capability:promo-eligibility",
+          "source_kind": "jira",
+          "source_system": "jira",
+          "source_ref": "jira:PROMO-412",
+          "source_revision": "2026-10-02T11:20:00Z",
+          "source_url": "https://jira.example.com/browse/PROMO-412",
+          "extraction": "deterministic",
+          "trust_tier": "unverified",
+          "valid_from": "2026-10-02T11:20:00Z",
+          "owner_team": "team:promotions",
+          "build_id": "jira-promo-20261124T180000Z",
+          "profile": "jira@1",
+          "ontology_version": "1.1",
+          "anchors": [
+            "system:storefront",
+            "component:storefront.promotions",
+            "capability:promo-eligibility"
+          ],
+          "relations": [
+            {
+              "rel": "changes",
+              "target": "code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04"
+            }
+          ]
+        }
+      },
+      "acme-lodestar.us-central1.lodestar-change": {
+        "data": {
+          "change_status": "done",
+          "release": "2026.10"
+        }
+      },
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "change"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n<!-- lodestar:header v1 -->\n> **Change** · order-management › system:storefront › component:storefront.promotions\n> **Source:** `jira:PROMO-412` @ `2026-10-02T11:20:00Z` · extraction: deterministic\n> **Trust:** unverified · **Status:** stable · **Valid from:** 2026-10-02\n> **Also about:** `capability:promo-eligibility`\n> **Relations:** changes `code-shop-core:rules/promo/clearance_rules.c/check_clearance_promo/eligibility-445e04`\n<!-- /lodestar:header -->\n\n# Change\n\nThe clearance promo check now re-runs when an item in a discounted cart goes on clearance and on mobile app cart edits (release 2026.10).\n\n# Work items\n\n* PROMO-415 (Story): Run clearance promo check when an item in a discounted cart goes on clearance\n* PROMO-419 (Bug): Clearance promo check skipped on mobile app cart edit\n\n## OKF Metadata\n\n```yaml\ntype: Change\ntags:\n  - promo-eligibility\nstatus: stable\ngenerated:\n  by: lodestar-jira-adapter/0.3\n  at: 2026-10-02T11:20:00Z\nsources:\n  - id: promo-412\n    resource: https://jira.example.com/browse/PROMO-412\n    title: PROMO-412\n  - id: promo-415\n    resource: https://jira.example.com/browse/PROMO-415\n    title: PROMO-415 Run clearance promo check when an item in a discounted cart\n      goes on clearance\n  - id: promo-419\n    resource: https://jira.example.com/browse/PROMO-419\n    title: PROMO-419 Clearance promo check skipped on mobile app cart edit\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  },
+  "index": {
+    "name": "projects/acme-lodestar/locations/us-central1/entryGroups/jira-promo/entries/agents",
+    "entryType": "projects/dataplex-types/locations/global/entryTypes/document",
+    "entrySource": {
+      "displayName": "Jira: PROMO",
+      "description": "Promotions epics: what changed, when and in which release. Use it for change history."
+    },
+    "aspects": {
+      "dataplex-types.global.document": {
+        "data": {
+          "type": "knowledge-base"
+        }
+      },
+      "dataplex-types.global.overview": {
+        "data": {
+          "content": "\n# Jira: PROMO\n\n## Change\n\n* [PROMO-401: Show promo-excluded items in the cart](/changes/PROMO-401.md) - The cart marks items a promo code does not discount.\n* [PROMO-412: Re-check promo eligibility when an item goes on clearance after the code is applied](/changes/PROMO-412.md) - The clearance promo check now re-runs when an item in a discounted cart goes on clearance and on mobile app cart edits (release 2026.10).\n\n## OKF Metadata\n\n```yaml\nokf_version: \"0.3\"\n```\n",
+          "contentType": "MARKDOWN"
+        }
+      }
+    }
+  }
+}

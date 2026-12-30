@@ -1,0 +1,16 @@
+{
+  "_note": "SYNTHETIC SAMPLE",
+  "key": "PROMO-412",
+  "issuetype": "Epic",
+  "project": "PROMO",
+  "summary": "Re-check promo eligibility when an item goes on clearance after the code is applied",
+  "status": "Done",
+  "fixVersions": ["2026.10"],
+  "components": ["Promotions"],
+  "labels": ["promo-eligibility"],
+  "updated": "2026-10-02T11:20:00Z",
+  "children": [
+    {"key": "PROMO-415", "issuetype": "Story", "summary": "Run clearance promo check when an item in a discounted cart goes on clearance"},
+    {"key": "PROMO-419", "issuetype": "Bug",   "summary": "Clearance promo check skipped on mobile app cart edit"}
+  ]
+}
